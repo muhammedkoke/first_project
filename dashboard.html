@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title> لوحة البيانات </title>
+    <link rel="stylesheet" href="style.css">
+      <link rel="icon" href="syria.jpeg">
+</head>
+
+<body>
+    <div class="dashboard-layout">
+        <!--Start Sidebar-->
+        <aside class="sidebar">
+            <div class="logo">لوحة الادارة</div>
+            <nav class="nav-menu">
+                <ul>
+                    <li class="active"><a href="#"><i class="icon">🏠</i>الرئيسية</a></li>
+                    <li><a href="#"><i class="icon">📊</i>الاحصائيات</a></li>
+                    <li><a href="#"><i class="icon">📝</i>التقارير</a></li>
+                    <li><a href="#"><i class="icon">👤</i>المستخدمون</a></li>
+                    <li><a href="login.html"><i class="icon">↩️</i>تسجيل الخروج</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <!--End Sidebar-->
+        <main class="main-content">
+            <header class="main-header">
+                <h1>مرحبا بك في لوحة الاحصائيات</h1>
+                <div class="stats-cards">
+                    <div class="card stat-card blue-bg">
+                        <h3>2,436</h3>
+                        <p>عدد الواردون اليومي</p>
+                    </div>
+                    <div class="card stat-card green-bg">
+                        <h3>9,531</h3>
+                        <p>عدد الواردون الاسبوعي </p>
+                    </div>
+                    <div class="card stat-card purple-bg">
+                        <h3>38,862</h3>
+                        <p>عدد الواردون الشهري</p>
+                    </div>
+                    <div class="card stat-card red-bg">
+                        <h3>13%</h3>
+                        <p>معدل الازدياد الشهري</p>
+                    </div>
+                </div>
+
+                <div class="data-sections">
+                    <div class="card chart-section">
+                        <h2>تقييم عام عن البيانات</h2>
+                        <div class="placeholder-chart">
+                            <img src="رسم بياني.jpg" width="250x200">
+                        </div>
+                    </div>
+                <div class="card table-section">
+                    <h2>اخر الملاحظات </h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th> الاسم</th>
+                                <th>الحالة</th>
+                                <th>رقم الوثيقة</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>مح**طي***</td>
+                                <td class="status-badge accepted">تمت الموافقة</td>
+                                <td>39954137</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>رم****صب***</td>
+                                <td class="status-badge waiting"> قيد الانتظار</td>
+                                <td>39537256</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>عم***** اح****</td>
+                                <td class="status-badge rejected">تم الرفض </td>
+                                <td>21348743</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+        </main>
+
+
+
+    </div>
+</body>
+
+</html>
